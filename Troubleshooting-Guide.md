@@ -19,3 +19,6 @@ When reporting issues, Please indicate:
  - system version number as appearing on the system
  - detailed description including actions that the user took to create the issue
  - Expected outcome and action from the system
+
+# Basic debugging
+Sometimes when errors occur in the system, they may appear vague or not show up at all. In such scenario, you can use your browser's debugging tools for more details. You can check the console tab or network for errors or warnings
