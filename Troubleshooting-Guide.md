@@ -14,3 +14,7 @@ Use this guide to identify and resolve common issues in HIS-Core New Architectur
 | System version not appearing                                   | - HEAD file is missing in the system directory or HEAD file is empty  
 
 # Issue Reporting guide
+When reporting issues, Please indicate:
+ - system version number as appearing on the system
+ - detailed description including actions that the user took to create the issue
+ - Expected outcome and action from the system
